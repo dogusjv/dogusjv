@@ -1,0 +1,48 @@
+body{
+    background-color: aqua;
+    background-image: url("https://media.tenor.com/AFfLK_fbkOIAAAAj/niko-dancing-with-background-removed-niko.gif");
+    background-size: 200px;
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-attachment: fixed;
+}
+p{  
+    font-size: 0.8in;
+    color: green;
+    background-image: url("https://jooinn.com/images/abstract-background-284.jpg");
+    background-size: cover;
+}
+div{
+    width: 400px;
+    height: 400px; 
+    margin: 30px;
+}
+#d1{
+    background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/efff9530-179d-4c65-8c32-41e9fe4bf472/dmfcmo0-c73fb627-e101-48de-b2d9-2082ae7133d7.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmZmOTUzMC0xNzlkLTRjNjUtOGMzMi00MWU5ZmU0YmY0NzIvZG1mY21vMC1jNzNmYjYyNy1lMTAxLTQ4ZGUtYjJkOS0yMDgyYWU3MTMzZDcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.4J0zSGKFOW7Bh6BNblWq037yPGTtDqGJFfBu5-tttKE");
+    background-size: cover;
+    border: 30px groove yellow;
+}
+#d2{
+    background-size: cover;
+    border-width: 30px;
+    border-style: solid;
+    border-image: linear-gradient(45deg,red, black ) 30;
+    background-image:  linear-gradient(rgba(0,255,0,0.5),rgba(255,255,255, 0.5)),url("https://static.wikia.nocookie.net/mems/images/7/78/EschkereTrimed.jpg/revision/latest?cb=20240428074347&path-prefix=ru");
+}
+img{
+    margin: auto;
+    display: flex;
+}
+#img1{
+    width: 50%;
+    margin-bottom: 50px;
+    border-radius: 50%;
+    box-shadow: 10px 10px 50px darkblue;
+}
+#img2{
+  width: 400px;
+  border-width: 30px;
+  border-style: solid;
+  border-image: repeating-linear-gradient(45deg, white, black ) 30;
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px; 
+}

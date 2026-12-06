@@ -1,0 +1,67 @@
+p{
+    font-size: 50px;
+    background-color: aquamarine;
+    color: yellow;
+    
+}
+span{
+    color: olivedrab;
+    display: block;
+    border: green 2px dotted;
+}
+a{
+    text-decoration: none;
+    border: dashed 2px teal;
+    font-size: 24px;
+    background-color: orange;
+    color: blue;
+    margin: 10px;
+    padding: 5px 10px;
+}
+a:hover{
+    font-weight: 700;
+    border: orange;
+    color: orange;
+    background-color: teal;
+}
+ul{
+    list-style: none;
+}
+li{
+    display: inline-block;
+}
+
+div{
+    border-width: 30px;
+}
+#first{
+    background-color: aqua;
+    width: 500px;
+    height: 500px;
+    font-size: 50px;
+    justify-content: center;
+align-items: center;
+display: flex;
+
+border-style: dashed dotted;
+border-color: red orange navy fuchsia;
+border-radius: 10% 20%;
+}
+#second{
+	width: 700px;
+	height: 800px;
+    padding: 50px;
+	background-color: grey;
+	border-style: groove;
+	border-color: red orange;
+    margin-top: 30px;
+
+}
+#third, #fourth{
+	width: 900px;
+	height: 200px;
+	background-color: pink;
+	border-style: dashed;
+	border-color:  orange;
+margin: 50px;
+}

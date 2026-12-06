@@ -1,0 +1,41 @@
+fr{
+
+    border: solid darkgray 1px;
+
+    float: right;
+
+    padding: 5px;
+
+}
+
+.fr img{
+
+    width: 300px;
+
+}
+
+.fl{
+
+    border: solid darkgray 1px;
+
+    float: left;
+
+    padding: 5px;
+
+}
+
+.fl img{
+
+    width: 200px;
+
+}
+a:hover{
+    text-decoration: underline;
+    text-decoration: wavy;
+}
+a:active{
+    color: green;
+}
+a:visited{
+    color: darkmagenta;
+}

@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Flow+Circular&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Press+Start+2P&family=Rubik+Glitch+Pop&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+body{
+    background-color: lightcyan;
+}
+p{
+    font-size: 50px;
+    color: blue;
+    background-color: yellow;
+    font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+ul, ol, dl{
+    font-size: 24px;
+    color: blue;
+}
+.l1 li{
+    padding-left: 16px;
+}
+ul{
+    margin-left: 150px;
+}
+@counter-style blacknwhite {
+  system: cyclic;
+  symbols: ◆ ◇;
+  suffix: " ";
+}
+
+ul.l2 {
+  list-style: blacknwhite;
+}
+@counter-style emoji {
+  system: fixed;
+  symbols: 😀 👻 👽 👾 🤖 🎃 😹 👋 👀 💋 🐛;
+  suffix: " ";
+}
+
+ul.l3 {
+  list-style: emoji;
+}
+@counter-style lower-ukrainian {
+system: alphabetic;
+symbols: '\430' '\431' '\432' '\433' '\434' '\435' '\454' '\436' '\437' '\438' '\456' '\43A' '\43B' '\43C' '\43D' '\43E' '\43F' '\440' '\441' '\442' '\443' '\444' '\445' '\446' '\447' '\448' '\44E' '\44F';
+/* symbols: 'а' 'б' 'в' 'г' 'д' 'е' 'є' 'ж' 'з' 'и' 'і' 'к' 'л' 'м' 'н' 'о' 'п' 'р' 'с' 'т' 'у' 'ф' 'х' 'ц' 'ч' 'ш' 'ю' 'я'; */
+suffix: ')';
+prefix: '('; 
+}
+.l4{
+    list-style: lower-ukranian;
+}
+.ls li::marker{
+color: blueviolet;
+font-size: 1.2em;
+}
+.l5 li::before{
+width:  30px;
+height: 24px;
+}
+.l5{
+    margin-left: 50px;
+}
