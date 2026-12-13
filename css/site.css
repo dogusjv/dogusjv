@@ -119,7 +119,7 @@ h1{
 
 .footer-block {
     flex: 1 1 220px;     /* Блоки однакові, але можуть звужуватися */
-    background-color: pink;
+    background-color: rgb(255, 204, 0);
     padding: 20px;
     border-radius: 12px;
     margin: 10px;
@@ -133,7 +133,7 @@ h1{
 }
 
 .footer-block a {
-    color: rgb(131, 58, 58);
+    color: rgb(225, 225, 225);
 }
 
 .sb{
@@ -165,17 +165,11 @@ h1{
 }
 
 .fa-google {
-  background: #dd4b39;
+  background: #008298;
   color: white;
 }
-
-.fa-linkedin {
-  background: #007bb5;
-  color: white;
-}
-
 .fa-youtube {
-  background: #bb0000;
+  background:   #ff0000;
   color: white;
 }
 
@@ -189,82 +183,11 @@ h1{
   color: white;
 }
 
-.fa-snapchat-ghost {
-  background: #fffc00;
-  color: white;
-  text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
-}
-
-.fa-skype {
-  background: #00aff0;
-  color: white;
-}
-
-.fa-android {
-  background: #a4c639;
-  color: white;
-}
-
-.fa-dribbble {
-  background: #ea4c89;
-  color: white;
-}
-
-.fa-vimeo {
-  background: #45bbff;
-  color: white;
-}
-
-.fa-tumblr {
-  background: #2c4762;
-  color: white;
-}
-
-.fa-vine {
-  background: #00b489;
-  color: white;
-}
-
-.fa-foursquare {
-  background: #45bbff;
-  color: white;
-}
-
-.fa-stumbleupon {
-  background: #eb4924;
-  color: white;
-}
-
-.fa-flickr {
-  background: #f40083;
-  color: white;
-}
-
-.fa-yahoo {
-  background: #430297;
-  color: white;
-}
-
-.fa-soundcloud {
-  background: #ff5500;
-  color: white;
-}
-
-.fa-reddit {
-  background: #ff5700;
-  color: white;
-}
-
-.fa-rss {
-  background: #ff6600;
-  color: white;
-}
-
 @media only screen and (max-width:800px){
   nav,main,aside{
     width: 100%;
   }
 }
 body{
-	background-color:blue;
+  background-color: #1e6dff;
 }
